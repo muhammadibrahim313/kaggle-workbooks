@@ -164,6 +164,7 @@ Each row has a Kaggle link and the matching notebook file in this repo.
 | Predicting the Odds of Heart Disease | https://www.kaggle.com/code/ibrahimqasimi/predicting-the-odds-of-heart-disease | [Open](./predicting-the-odds-of-heart-disease.ipynb) |
 | Diabetes Prediction Challenge \| Top 5% | https://www.kaggle.com/code/ibrahimqasimi/diabetes-prediction-challenge-top5 | [Open](./diabetes-prediction-challenge-top5.ipynb) |
 | Enterprise Recommendation Engine | https://www.kaggle.com/code/ibrahimqasimi/enterprise-recommendation-engine | [Open](./enterprise-recommendation-engine.ipynb) |
+| KNN from Scratch \| Diabetes Example | https://www.kaggle.com/code/ibrahimqasimi/knn-from-scratch-diabetes-example-ml | [Open](./knn-from-scratch-diabetes-example-ml.ipynb) |
 
 ### Science and signals
 
