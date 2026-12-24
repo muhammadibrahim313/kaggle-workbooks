@@ -170,6 +170,7 @@ Each row has a Kaggle link and the matching notebook file in this repo.
 | Notebook | Kaggle | GitHub |
 |---|---|---|
 | Santa 2025 \| Optimal Polygon Packing Solution | https://www.kaggle.com/code/ibrahimqasimi/santa-2025-optimal-polygon-packing-solution | [Open](./santa-2025-optimal-polygon-packing-solution.ipynb) |
+| Deep RL Complete Guide | https://www.kaggle.com/code/ibrahimqasimi/deep-rl-complete-guide | [Open](./deep-rl-complete-guide.ipynb) |
 
 ### Bonus Notebook
 
