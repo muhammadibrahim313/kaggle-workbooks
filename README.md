@@ -119,6 +119,7 @@ Each row has a Kaggle link and the matching notebook file in this repo.
 |---|---|---|
 | Amazon Stocks Data Analysis | https://www.kaggle.com/code/ibrahimqasimi/amazon-stocks-data-analysis | [Open](./amazon-stocks-data-analysis.ipynb) |
 | NVIDIA Multi Timeframe Stock Analysis 1999 to 2025 | https://www.kaggle.com/code/ibrahimqasimi/nvidia-multi-timeframe-stock-analysis-1999-2025 | [Open](./nvidia-multi-timeframe-stock-analysis-1999-2025.ipynb) |
+| Helios Corn Futures \| Enhanced Feature Engineering | https://www.kaggle.com/code/ibrahimqasimi/helios-corn-futures-enhanced-feature-engineering | [Open](./helios-corn-futures-enhanced-feature-engineering.ipynb) |
 
 ### Machine Learning and Tabular
 
