@@ -95,6 +95,7 @@ Each row has a Kaggle link and the matching notebook file in this repo.
 | [EDA] How Small Is Small in Leonardo Airborne? | https://www.kaggle.com/code/ibrahimqasimi/eda-how-small-is-small-in-leonardo-airborne | [Open](./eda-how-small-is-small-in-leonardo-airborne.ipynb) |
 | Pig Posture Recognition Baseline | https://www.kaggle.com/code/ibrahimqasimi/pig-posture-recognition-baseline | [Open](./pig-posture-recognition-baseline.ipynb) |
 | Jaguar Re-Identification Challenge Baseline | https://www.kaggle.com/code/ibrahimqasimi/jaguar-re-identification-challenge-baseline | [Open](./jaguar-re-identification-challenge-baseline.ipynb) |
+| DINOv2 Visual Features \| End-to-End Feature Extraction | https://www.kaggle.com/code/ibrahimqasimi/dinov2-visual-features-end-to-end-feature-extract | [Open](./dinov2-visual-features-end-to-end-feature-extract.ipynb) |
 
 ### NLP
 
