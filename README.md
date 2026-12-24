@@ -121,6 +121,7 @@ Each row has a Kaggle link and the matching notebook file in this repo.
 | Kaggle Mastery: Summarize Kaggle solution write up | https://www.kaggle.com/code/ibrahimqasimi/kaggle-mastery-summarize-kaggle-solution-write-up | [Open](./kaggle-mastery-summarize-kaggle-solution-write-up.ipynb) |
 | Steering an LLM at inference (SAE feature vectors) | https://www.kaggle.com/code/ibrahimqasimi/steering-an-llm-at-inference-sae-feature-vectors | [Open](./Steering_an_LLM_at_inference_time_(SAE_feature_vectors).ipynb) |
 | Deterministic Pricing with Semantic Retrieval & CoT | https://www.kaggle.com/code/ibrahimqasimi/deterministic-pricing-with-semantic-retrieval-cot | [Open](./deterministic-pricing-with-semantic-retrieval-cot.ipynb) |
+| [MCP] ARC Prize AGI-2 2026 \| Starter | https://www.kaggle.com/code/ibrahimqasimi/mcp-arc-prize-agi-2-2026-starter | [Open](./mcp-arc-prize-agi-2-2026-starter.ipynb) |
 
 ### Time Series and Finance
 
