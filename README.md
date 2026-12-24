@@ -173,6 +173,7 @@ Each row has a Kaggle link and the matching notebook file in this repo.
 | [0.375] Biological Function of a Protein | https://www.kaggle.com/code/ibrahimqasimi/biological-protein-function-prediction-cafa-6 | [Open](./biological-protein-function-prediction-cafa-6.ipynb) |
 | BirdCLEF'26 \| Acoustic Species Identification \| EDA | https://www.kaggle.com/code/ibrahimqasimi/birdclef-26-acoustic-species-identification-eda | [Open](./birdclef-26-acoustic-species-identification-eda.ipynb) |
 | Brain-to-Text \| Decode Intracortical Neural Activity | https://www.kaggle.com/code/ibrahimqasimi/brain-to-text-decode-intracortical-neural-activity | [Open](./brain-to-text-decode-intracortical-neural-activity.ipynb) |
+| ECG Image Digitization \| Exploration and the SNR Metric | https://www.kaggle.com/code/ibrahimqasimi/ecg-btajiv1 | [Open](./ecg-btajiv1.ipynb) |
 
 ### Optimisation and RL
 
