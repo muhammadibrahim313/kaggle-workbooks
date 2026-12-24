@@ -93,6 +93,7 @@ Each row has a Kaggle link and the matching notebook file in this repo.
 | Fruits 360 Classified by ResNet 99.99% | https://www.kaggle.com/code/ibrahimqasimi/fruits-360-classified-by-resnet-acc-99-99 | [Open](./fruits-360-classified-by-resnet-acc-99-99.ipynb) |
 | [EDA] How Small Is Small in Leonardo Airborne? | https://www.kaggle.com/code/ibrahimqasimi/eda-how-small-is-small-in-leonardo-airborne | [Open](./eda-how-small-is-small-in-leonardo-airborne.ipynb) |
 | Pig Posture Recognition Baseline | https://www.kaggle.com/code/ibrahimqasimi/pig-posture-recognition-baseline | [Open](./pig-posture-recognition-baseline.ipynb) |
+| Jaguar Re-Identification Challenge Baseline | https://www.kaggle.com/code/ibrahimqasimi/jaguar-re-identification-challenge-baseline | [Open](./jaguar-re-identification-challenge-baseline.ipynb) |
 
 ### NLP
 
