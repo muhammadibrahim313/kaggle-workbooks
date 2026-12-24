@@ -219,5 +219,5 @@ If these notebooks help you, please star the repo.
 It helps more learners discover the work.
 
 <div align="center">
-Last Updated: January 2026
+Last Updated: December 2026
 </div>
