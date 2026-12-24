@@ -40,6 +40,7 @@ Main hub (all notebooks):
 - Time Series and Finance
 - Machine Learning and Tabular
 - Science and signals
+- Optimisation and RL
 
 Tip: For the newest work first, open the Kaggle link above and sort by “Updated”.
 
@@ -150,6 +151,12 @@ Each row has a Kaggle link and the matching notebook file in this repo.
 |---|---|---|
 | [0.375] Biological Function of a Protein | https://www.kaggle.com/code/ibrahimqasimi/biological-protein-function-prediction-cafa-6 | [Open](./biological-protein-function-prediction-cafa-6.ipynb) |
 | BirdCLEF'26 \| Acoustic Species Identification \| EDA | https://www.kaggle.com/code/ibrahimqasimi/birdclef-26-acoustic-species-identification-eda | [Open](./birdclef-26-acoustic-species-identification-eda.ipynb) |
+
+### Optimisation and RL
+
+| Notebook | Kaggle | GitHub |
+|---|---|---|
+| Santa 2025 \| Optimal Polygon Packing Solution | https://www.kaggle.com/code/ibrahimqasimi/santa-2025-optimal-polygon-packing-solution | [Open](./santa-2025-optimal-polygon-packing-solution.ipynb) |
 
 ### Bonus Notebook
 
