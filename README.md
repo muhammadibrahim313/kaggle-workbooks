@@ -125,6 +125,7 @@ Each row has a Kaggle link and the matching notebook file in this repo.
 | Steering an LLM at inference (SAE feature vectors) | https://www.kaggle.com/code/ibrahimqasimi/steering-an-llm-at-inference-sae-feature-vectors | [Open](./Steering_an_LLM_at_inference_time_(SAE_feature_vectors).ipynb) |
 | Deterministic Pricing with Semantic Retrieval & CoT | https://www.kaggle.com/code/ibrahimqasimi/deterministic-pricing-with-semantic-retrieval-cot | [Open](./deterministic-pricing-with-semantic-retrieval-cot.ipynb) |
 | [MCP] ARC Prize AGI-2 2026 \| Starter | https://www.kaggle.com/code/ibrahimqasimi/mcp-arc-prize-agi-2-2026-starter | [Open](./mcp-arc-prize-agi-2-2026-starter.ipynb) |
+| AIMO3 \| Persona + Toph | https://www.kaggle.com/code/ibrahimqasimi/aimo3-persona-toph | [Open](./aimo3-persona-toph.ipynb) |
 
 ### Time Series and Finance
 
