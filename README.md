@@ -144,6 +144,7 @@ Each row has a Kaggle link and the matching notebook file in this repo.
 | Mercor Cheating Detection | https://www.kaggle.com/code/ibrahimqasimi/mercor-cheating-detection | [Open](./mercor-cheating-detection.ipynb) |
 | WiDS 2026 \| Complete EDA \| Cat, LGBM, XGB \| Ensemble | https://www.kaggle.com/code/ibrahimqasimi/wids-2026-complete-eda-cat-lgbm-xgb-ensemble | [Open](./wids-2026-complete-eda-cat-lgbm-xgb-ensemble.ipynb) |
 | NCAA 2026 \| EDA, Elo Ratings and Gradient Ensemble | https://www.kaggle.com/code/ibrahimqasimi/ncaa-2026-eda-elo-ratings-and-gradient-esemble | [Open](./ncaa-2026-eda-elo-ratings-and-gradient-esemble.ipynb) |
+| Predicting the Odds of Heart Disease | https://www.kaggle.com/code/ibrahimqasimi/predicting-the-odds-of-heart-disease | [Open](./predicting-the-odds-of-heart-disease.ipynb) |
 
 ### Science and signals
 
