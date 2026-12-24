@@ -100,6 +100,7 @@ Each row has a Kaggle link and the matching notebook file in this repo.
 | [Infer] Scientific Image Forgery \| DINOv2 \| 65th Place | https://www.kaggle.com/code/ibrahimqasimi/infer-scientific-img-forgery-dinov2-65th-place | [Open](./infer-scientific-img-forgery-dinov2-65th-place.ipynb) |
 | [Inference] Leonardo Airborne Object Recognition | https://www.kaggle.com/code/ibrahimqasimi/inference-leonardo-airborne-object-recognition | [Open](./inference-leonardo-airborne-object-recognition.ipynb) |
 | CSIRO Biomass \| Silver Medal \| Training [0.74/0.63] | https://www.kaggle.com/code/ibrahimqasimi/csiro-biomass-33rd-rank-training-0-74-0-63 | [Open](./csiro-biomass-33rd-rank-training-0-74-0-63.ipynb) |
+| CSIRO Biomass \| Silver Medal \| Inference [0.74/0.63] | https://www.kaggle.com/code/ibrahimqasimi/csiro-biomass-33rd-rank-inference-0-74-0-63 | [Open](./csiro-biomass-33rd-rank-inference-0-74-0-63.ipynb) |
 
 ### NLP
 
