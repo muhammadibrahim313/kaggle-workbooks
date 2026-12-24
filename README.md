@@ -151,6 +151,7 @@ Each row has a Kaggle link and the matching notebook file in this repo.
 | NCAA 2026 \| EDA, Elo Ratings and Gradient Ensemble | https://www.kaggle.com/code/ibrahimqasimi/ncaa-2026-eda-elo-ratings-and-gradient-esemble | [Open](./ncaa-2026-eda-elo-ratings-and-gradient-esemble.ipynb) |
 | Predicting the Odds of Heart Disease | https://www.kaggle.com/code/ibrahimqasimi/predicting-the-odds-of-heart-disease | [Open](./predicting-the-odds-of-heart-disease.ipynb) |
 | Diabetes Prediction Challenge \| Top 5% | https://www.kaggle.com/code/ibrahimqasimi/diabetes-prediction-challenge-top5 | [Open](./diabetes-prediction-challenge-top5.ipynb) |
+| Enterprise Recommendation Engine | https://www.kaggle.com/code/ibrahimqasimi/enterprise-recommendation-engine | [Open](./enterprise-recommendation-engine.ipynb) |
 
 ### Science and signals
 
