@@ -74,6 +74,7 @@ Each row has a Kaggle link and the matching notebook file in this repo.
 | ICC Women's Cricket World Cup 2025 \| Congrats India | https://www.kaggle.com/code/ibrahimqasimi/icc-women-s-cricket-world-cup-2025-congrats-india | [Open](./icc-women-s-cricket-world-cup-2025-congrats-india.ipynb) |
 | Unreal Engine \| Analysis From Past to Future | https://www.kaggle.com/code/ibrahimqasimi/unreal-engine-analysis-from-past-to-future | [Open](./unreal-engine-analysis-from-past-to-future.ipynb) |
 | Venezuela: Resource Dependency & Economic Evolution | https://www.kaggle.com/code/ibrahimqasimi/venezuela-resource-dependency-economic-evolution | [Open](./venezuela-resource-dependency-economic-evolution.ipynb) |
+| Data Analysis \| ICC Men's T20 World Cup 2026 | https://www.kaggle.com/code/ibrahimqasimi/data-analysis-icc-men-s-t20-world-cup-2026 | [Open](./data-analysis-icc-men-s-t20-world-cup-2026.ipynb) |
 
 ### Computer Vision
 
