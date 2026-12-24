@@ -140,6 +140,7 @@ Each row has a Kaggle link and the matching notebook file in this repo.
 | Wine Chemistry to Quality ML Guide | https://www.kaggle.com/code/ibrahimqasimi/wine-chemistry-to-quality-ml-guide | [Open](./wine-chemistry-to-quality-ml-guide.ipynb) |
 | PS4E11 Mental Health Data CatBoost | https://www.kaggle.com/code/ibrahimqasimi/ps4e11-mental-health-data-catboost | [Open](./ps4e11-mental-health-data-catboost.ipynb) |
 | Mercor Cheating Detection | https://www.kaggle.com/code/ibrahimqasimi/mercor-cheating-detection | [Open](./mercor-cheating-detection.ipynb) |
+| WiDS 2026 \| Complete EDA \| Cat, LGBM, XGB \| Ensemble | https://www.kaggle.com/code/ibrahimqasimi/wids-2026-complete-eda-cat-lgbm-xgb-ensemble | [Open](./wids-2026-complete-eda-cat-lgbm-xgb-ensemble.ipynb) |
 
 ### Bonus Notebook
 
