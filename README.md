@@ -127,6 +127,7 @@ Each row has a Kaggle link and the matching notebook file in this repo.
 | [MCP] ARC Prize AGI-2 2026 \| Starter | https://www.kaggle.com/code/ibrahimqasimi/mcp-arc-prize-agi-2-2026-starter | [Open](./mcp-arc-prize-agi-2-2026-starter.ipynb) |
 | AIMO3 \| Persona + Toph | https://www.kaggle.com/code/ibrahimqasimi/aimo3-persona-toph | [Open](./aimo3-persona-toph.ipynb) |
 | Sheep Word Problem and Reasoning Benchmark | https://www.kaggle.com/code/ibrahimqasimi/sheep-word-problem-and-reasoning-benchmark | [Open](./sheep-word-problem-and-reasoning-benchmark.ipynb) |
+| Self Identity Stability Probe Benchmark | https://www.kaggle.com/code/ibrahimqasimi/self-identity-stability-probe-benchmark | [Open](./self-identity-stability-probe-benchmark.ipynb) |
 
 ### Time Series and Finance
 
