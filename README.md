@@ -101,6 +101,7 @@ Each row has a Kaggle link and the matching notebook file in this repo.
 | [Inference] Leonardo Airborne Object Recognition | https://www.kaggle.com/code/ibrahimqasimi/inference-leonardo-airborne-object-recognition | [Open](./inference-leonardo-airborne-object-recognition.ipynb) |
 | CSIRO Biomass \| Silver Medal \| Training [0.74/0.63] | https://www.kaggle.com/code/ibrahimqasimi/csiro-biomass-33rd-rank-training-0-74-0-63 | [Open](./csiro-biomass-33rd-rank-training-0-74-0-63.ipynb) |
 | CSIRO Biomass \| Silver Medal \| Inference [0.74/0.63] | https://www.kaggle.com/code/ibrahimqasimi/csiro-biomass-33rd-rank-inference-0-74-0-63 | [Open](./csiro-biomass-33rd-rank-inference-0-74-0-63.ipynb) |
+| Deploy Your First Deep Learning Model on Hugging Face | https://www.kaggle.com/code/ibrahimqasimi/deploy-your-1st-deep-learning-model-on-huggingface | [Open](./deploy-your-1st-deep-learning-model-on-huggingface.ipynb) |
 
 ### NLP
 
