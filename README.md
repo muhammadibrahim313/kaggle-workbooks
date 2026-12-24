@@ -150,7 +150,6 @@ Each row has a Kaggle link and the matching notebook file in this repo.
 | Predicting Student Test Scores (LGBM, NN) | https://www.kaggle.com/code/ibrahimqasimi/predicting-student-test-scores-lgbm-nn | [Open](./predicting-student-test-scores-lgbm-nn.ipynb) |
 | House Price Predictions | https://www.kaggle.com/code/ibrahimqasimi/house-price-predictions-eda-modelling | [Open](./house-price-predictions-eda-modelling.ipynb) |
 | Bank Churn Prediction | https://www.kaggle.com/code/ibrahimqasimi/unlocking-bank-churn-secrets-eda-modelling | [Open](./unlocking-bank-churn-secrets-eda-modelling.ipynb) |
-| Credit Card Approval Prediction | https://www.kaggle.com/code/ibrahimqasimi/credit-card-approval-prediction | [Open](./credit-card-approval-prediction.ipynb) |
 | Titanic Survival Prediction | https://www.kaggle.com/code/ibrahimqasimi/titanic-survival-prediction-beginner-friendly | [Open](./titanic-survival-prediction-beginner-friendly.ipynb) |
 | Iris ML 100% Random Forest | https://www.kaggle.com/code/ibrahimqasimi/iris-ml-100-with-random-forest | [Open](./iris-ml-100-with-random-forest.ipynb) |
 | Abalone Age Regression Forecast | https://www.kaggle.com/code/ibrahimqasimi/shell-clock-abalone-age-regression-forecast | [Open](./shell-clock-abalone-age-regression-forecast.ipynb) |
