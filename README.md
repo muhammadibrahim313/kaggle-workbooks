@@ -148,6 +148,7 @@ Each row has a Kaggle link and the matching notebook file in this repo.
 | Notebook | Kaggle | GitHub |
 |---|---|---|
 | [0.375] Biological Function of a Protein | https://www.kaggle.com/code/ibrahimqasimi/biological-protein-function-prediction-cafa-6 | [Open](./biological-protein-function-prediction-cafa-6.ipynb) |
+| BirdCLEF'26 \| Acoustic Species Identification \| EDA | https://www.kaggle.com/code/ibrahimqasimi/birdclef-26-acoustic-species-identification-eda | [Open](./birdclef-26-acoustic-species-identification-eda.ipynb) |
 
 ### Bonus Notebook
 
