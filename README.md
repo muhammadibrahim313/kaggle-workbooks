@@ -91,6 +91,7 @@ Each row has a Kaggle link and the matching notebook file in this repo.
 | Sign Language \| ASL \| CNN | https://www.kaggle.com/code/ibrahimqasimi/sign-language-asl-cnn-simple-solution | [Open](./sign-language-asl-cnn-simple-solution.ipynb) |
 | Face Mask Detect by CNN 98.4% | https://www.kaggle.com/code/ibrahimqasimi/face-mask-detect-by-cnn-98-4 | [Open](./face-mask-detect-by-cnn-98-4.ipynb) |
 | Fruits 360 Classified by ResNet 99.99% | https://www.kaggle.com/code/ibrahimqasimi/fruits-360-classified-by-resnet-acc-99-99 | [Open](./fruits-360-classified-by-resnet-acc-99-99.ipynb) |
+| [EDA] How Small Is Small in Leonardo Airborne? | https://www.kaggle.com/code/ibrahimqasimi/eda-how-small-is-small-in-leonardo-airborne | [Open](./eda-how-small-is-small-in-leonardo-airborne.ipynb) |
 
 ### NLP
 
