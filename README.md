@@ -41,6 +41,7 @@ Main hub (all notebooks):
 - Machine Learning and Tabular
 - Science and signals
 - Optimisation and RL
+- Guides
 
 Tip: For the newest work first, open the Kaggle link above and sort by “Updated”.
 
@@ -51,7 +52,6 @@ Tip: For the newest work first, open the Kaggle link above and sort by “Update
 Data Analysis, EDA, Machine Learning, Deep Learning, Computer Vision, NLP, CNN, RNN, Transformers, LLM, Fine-tuning, Time Series, Tabular Data, Image Classification, Kaggle Competition
 
 Planned next:
-- Optuna Tuning
 - Object Detection
 
 ---
@@ -180,6 +180,16 @@ Each row has a Kaggle link and the matching notebook file in this repo.
 |---|---|---|
 | Santa 2025 \| Optimal Polygon Packing Solution | https://www.kaggle.com/code/ibrahimqasimi/santa-2025-optimal-polygon-packing-solution | [Open](./santa-2025-optimal-polygon-packing-solution.ipynb) |
 | Deep RL Complete Guide | https://www.kaggle.com/code/ibrahimqasimi/deep-rl-complete-guide | [Open](./deep-rl-complete-guide.ipynb) |
+
+### Guides
+
+Three guides that had their own small repos before. They are complete notebooks to learn from.
+
+| Notebook | GitHub |
+|---|---|
+| Pandas: a complete guide for data science | [Open](./pandas-complete-guide-for-data-science.ipynb) |
+| Time series: a beginner's guide with examples | [Open](./time-series-magic-your-ultimate-beginner-s-guide.ipynb) |
+| Machine learning models and tuning with Optuna | [Open](./machine-learning-models-and-tuning-with-optuna.ipynb) |
 
 ### Bonus Notebook
 
